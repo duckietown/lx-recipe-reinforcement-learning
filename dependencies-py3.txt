@@ -3,9 +3,10 @@
 # These are installed in both the robot image (Dockerfile) and the editor image (Dockerfile.vscode).
 # Training-only packages (PyTorch, ...) are in dependencies-vscode.txt.
 
-# Duckiematrix gym mode (these are the releases that can reset the robot to a pose)
+# Duckiematrix gym mode (these are the releases that can reset the robot to a pose; sdk 0.3.4 is the first
+# whose motors component writes to the queue the wheels driver reads, so the policy can drive a real robot)
 duckietown-messages>=0.1.2,<0.2
-duckietown-sdk>=0.3.3,<0.4
+duckietown-sdk>=0.3.4,<0.4
 gym-duckiematrix>=0.1.1,<0.2
 
 gymnasium>=1.2,<2
